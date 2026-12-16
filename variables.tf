@@ -72,7 +72,7 @@ EOT
         contains(["Africa", "Asia Pacific", "Australia", "Brazil", "Canada", "Europe", "France", "Germany", "India", "Japan", "Korea", "Norway", "Switzerland", "UAE", "UK", "United States", "usgov"], v.data_location)
       )
     ])
-    error_message = "must be one of: Africa, Asia Pacific, Australia, Brazil, Canada, Europe, France, Germany, India, Japan, Korea, Norway, Switzerland, UAE, UK, United States, usgov"
+    error_message = "must be one of: \"Africa\", \"Asia Pacific\", \"Australia\", \"Brazil\", \"Canada\", \"Europe\", \"France\", \"Germany\", \"India\", \"Japan\", \"Korea\", \"Norway\", \"Switzerland\", \"UAE\", \"UK\", \"United States\", \"usgov\""
   }
   validation {
     condition = alltrue([
